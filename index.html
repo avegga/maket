@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стеллажи для склада</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">WR</span>
+        <span class="brand__text">
+          <strong>Warehouse Rack</strong>
+          <span>Каталог решений</span>
+        </span>
+      </a>
+      <div class="menu-title">Разделы каталога</div>
+      <nav class="menu" aria-label="Категории">
+        <a class="menu-item is-active" href="index.html" aria-current="page"><span class="menu-item__icon">▥</span><span class="menu-item__label">Стеллажи для склада</span></a>
+        <a class="menu-item" href="torgovye-stellazhi.html"><span class="menu-item__icon">▤</span><span class="menu-item__label">Торговые стеллажи для магазина</span></a>
+        <a class="menu-item" href="metallicheskaya-mebel.html"><span class="menu-item__icon">▣</span><span class="menu-item__label">Металлическая мебель</span></a>
+        <a class="menu-item" href="tekhnika-dlya-sklada.html"><span class="menu-item__icon">↯</span><span class="menu-item__label">Техника для склада</span></a>
+        <a class="menu-item" href="promyshlennaya-mebel.html"><span class="menu-item__icon">▦</span><span class="menu-item__label">Промышленная мебель</span></a>
+        <a class="menu-item" href="tara-i-upakovka.html"><span class="menu-item__icon">▢</span><span class="menu-item__label">Тара и упаковка</span></a>
+        <a class="menu-item" href="uslugi.html"><span class="menu-item__icon">✦</span><span class="menu-item__label">Услуги</span></a>
+      </nav>
+      <div class="sidebar-note">Меню работает как у отдельного каталога: каждый пункт открывает свою HTML-страницу, а активный раздел подсвечивается.</div>
+    </aside>
+
+    <main class="content-panel">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Складские системы хранения</span>
+          <h1>Стеллажи для склада</h1>
+          <p>Отдельная страница раздела с собственным контентом. Пользователь может переходить между категориями через меню слева, как в полноценном каталоге сайта.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#solutions">Смотреть решения</a>
+            <a class="button button--ghost" href="uslugi.html">Перейти к услугам</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-art"></div>
+          <div class="hero-points">
+            <div class="point"><strong>Паллетные</strong><span>Фронтальные и усиленные схемы для интенсивной работы.</span></div>
+            <div class="point"><strong>Полочные</strong><span>Для коробов, комплектовки и адресного хранения.</span></div>
+            <div class="point"><strong>БУ и новые</strong><span>Можно адаптировать каталог под любой формат предложения.</span></div>
+            <div class="point"><strong>Монтаж</strong><span>Подбор, доставка и запуск под площадь склада.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="stats-grid">
+        <article class="stat"><strong>15 000 кг</strong><span>максимальная нагрузка на секцию в усиленных сериях</span></article>
+        <article class="stat"><strong>до 10 м</strong><span>высота рам для резервного и высотного хранения</span></article>
+        <article class="stat"><strong>от 1 дня</strong><span>на подготовку коммерческого предложения и схемы размещения</span></article>
+      </div>
+
+      <div class="section-head" id="solutions">
+        <div>
+          <span class="eyebrow">Основные решения</span>
+          <h2>Конфигурации для типовых складских задач</h2>
+        </div>
+        <p>Блок контента уже отделен от меню, поэтому для каждой категории можно собирать собственную структуру, тексты и карточки без изменения навигации.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card"><span class="chip">Паллетные</span><h3>Фронтальные линии</h3><p>Решение под высокую оборачиваемость, прямой доступ к каждой паллете и работу техники в проходах.</p><ul class="list"><li>Высокая плотность хранения</li><li>Удобно для приемки и отгрузки</li><li>Легко масштабировать</li></ul></article>
+        <article class="card"><span class="chip">Полочные</span><h3>Зоны комплектовки</h3><p>Участки под мелкоштучный ассортимент, архивы, запасные части и хранение в коробах.</p><ul class="list"><li>Быстрый доступ к товару</li><li>Гибкая разбивка по ярусам</li><li>Подходит под ручную сборку</li></ul></article>
+        <article class="card"><span class="chip">Усиленные</span><h3>Тяжелые грузы</h3><p>Секции для массивных товаров, высокой нагрузки на ярус и длительной эксплуатации на промышленных площадках.</p><ul class="list"><li>До 3000 кг на ярус</li><li>Подходит для РЦ и производств</li><li>Работает на тяжелом потоке</li></ul></article>
+      </div>
+
+      <section class="table-panel">
+        <span class="eyebrow">Сценарий страницы</span>
+        <div class="section-head">
+          <div><h2>Как работает меню на отдельных страницах</h2></div>
+          <p>Страница открывается как самостоятельный раздел сайта. Меню не подменяет блоки внутри одного HTML, а ведет на отдельные документы.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-col"><h3>Что видит пользователь</h3><ul class="list"><li>Список категорий в боковом меню.</li><li>Подсветку текущего раздела.</li><li>Отдельный URL или файл у каждой категории.</li></ul></div>
+          <div class="compare-col"><h3>Что это дает</h3><ul class="list"><li>Удобно расширять каталог.</li><li>Каждая страница индексируется отдельно.</li><li>Можно делать уникальные тексты и SEO под разделы.</li></ul></div>
+        </div>
+      </section>
+
+      <section class="city-panel">
+        <span class="eyebrow">География</span>
+        <h2>Поставки по России</h2>
+        <p>Москва, Санкт-Петербург, Екатеринбург, Казань, Новосибирск, Ростов-на-Дону, Краснодар, Самара и другие города.</p>
+        <div class="city-list"><span>Москва</span><span>Санкт-Петербург</span><span>Казань</span><span>Екатеринбург</span><span>Новосибирск</span><span>Ростов-на-Дону</span><span>Краснодар</span><span>Самара</span></div>
+      </section>
+
+      <div class="footer">Демо-структура мини-сайта. Эту схему можно дальше масштабировать под реальные страницы каталога.</div>
+    </main>
+  </div>
+</body>
+</html>
